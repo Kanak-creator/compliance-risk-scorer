@@ -1,0 +1,41 @@
+# Virtual environment
+compliance-risk-env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Generated data (reproducible via generate_data.py)
+data/compliance_data.csv
+data/compliance_data_featured.csv
+
+# Charts (reproducible via eda.py and train.py)
+data/*.png
+
+# Trained models (reproducible via train.py and explainability.py)
+src/models/risk_model.pkl
+src/models/shap_explainer.pkl
+src/models/le_request.pkl
+src/models/le_status.pkl
+src/models/le_region.pkl
+
+# Environment variables
+.env
+.env.local
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

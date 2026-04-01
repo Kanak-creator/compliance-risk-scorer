@@ -1,0 +1,13 @@
+version: "3.9"
+services:
+  compliance-risk-api:
+    build: .
+    container_name: compliance-risk-scorer
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./src/models:/app/src/models
+      - ./data:/app/data
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped

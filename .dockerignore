@@ -1,0 +1,9 @@
+compliance-risk-env/
+__pycache__/
+*.pyc
+*.pyo
+.git/
+.gitignore
+*.png
+notebooks/
+tests/
